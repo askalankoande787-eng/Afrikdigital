@@ -1,13 +1,129 @@
-html lang="fr">
+
+<!DOCTYPE html>
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mon premier site</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AFRIKDIGITAL | Le savoir qui transforme votre avenir</title>
+<meta name="description" content="AFRIKDIGITAL : formations, innovation et services numériques en Afrique.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#f7f9f8;color:#172b25;line-height:1.6}
+header{background:#073c30;color:white;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.logo{font-size:25px;font-weight:bold;color:#f5c451}
+nav{display:flex;gap:17px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px}
+.hero{text-align:center;padding:85px 20px;background:linear-gradient(135deg,#064b38,#087e59);color:white}
+.hero h1{font-size:38px;line-height:1.2;margin-bottom:20px}
+.hero p{max-width:650px;margin:0 auto 25px;font-size:18px}
+.btn{display:inline-block;padding:13px 23px;border-radius:7px;background:#f5c451;color:#18372c;text-decoration:none;font-weight:bold;margin:5px}
+.btn2{background:white;color:#07533d}
+section{padding:65px 7%;text-align:center}
+section h2{font-size:29px;color:#07533d;margin-bottom:12px}
+.intro{max-width:700px;margin:0 auto 30px;color:#52635c}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:30px;text-align:left}
+.card{background:white;padding:25px;border-radius:12px;box-shadow:0 4px 16px #0000000d;border:1px solid #e8eeea}
+.card .emoji{font-size:35px}
+.card h3{margin:12px 0;color:#08704e}
+.card p{color:#64736d;font-size:15px}
+.about{background:#eaf3ed}
+.contact{background:#073c30;color:white}
+.contact h2{color:#f5c451}
+.contact p{margin:12px auto;max-width:600px}
+footer{background:#042a22;color:white;text-align:center;padding:22px;font-size:13px}
+@media(max-width:600px){
+.hero h1{font-size:30px}
+header{justify-content:center}
+nav{justify-content:center}
+section{padding:48px 6%}
+}
+</style>
 </head>
 <body>
 
-    <h1>Bienvenue sur mon site !</h1>
-    <p>Mon site web fonctionne.</p>
+<header>
+<div class="logo">AFRIKDIGITAL</div>
+<nav>
+<a href="#accueil">Accueil</a>
+<a href="#apropos">À propos</a>
+<a href="#formations">Formations</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="hero" id="accueil">
+<h1>Bienvenue chez AFRIKDIGITAL</h1>
+<p>Le savoir qui transforme votre avenir. Découvrez le numérique, développez vos compétences et construisez votre réussite.</p>
+<a class="btn" href="#formations">Découvrir nos formations</a>
+<a class="btn btn2" href="#contact">Nous contacter</a>
+</div>
+
+<section id="apropos" class="about">
+<h2>Qui sommes-nous ?</h2>
+<p class="intro">AFRIKDIGITAL est une initiative dédiée à la connaissance, à la formation et à la transformation numérique en Afrique. Notre ambition est de rendre les opportunités du numérique plus accessibles à tous.</p>
+</section>
+
+<section id="formations">
+<h2>Nos formations</h2>
+<p class="intro">Développez vos compétences grâce aux connaissances numériques.</p>
+<div class="cards">
+<div class="card">
+<div class="emoji">💻</div>
+<h3>Informatique</h3>
+<p>Découvrez les outils informatiques et apprenez à mieux utiliser votre ordinateur.</p>
+</div>
+<div class="card">
+<div class="emoji">🌐</div>
+<h3>Internet et numérique</h3>
+<p>Apprenez à utiliser Internet et les outils numériques au quotidien.</p>
+</div>
+<div class="card">
+<div class="emoji">🤖</div>
+<h3>Intelligence artificielle</h3>
+<p>Découvrez les possibilités de l'intelligence artificielle et ses applications.</p>
+</div>
+</div>
+</section>
+
+<section id="services" class="about">
+<h2>Nos services numériques</h2>
+<p class="intro">Des solutions pour accompagner votre évolution dans le monde numérique.</p>
+<div class="cards">
+<div class="card">
+<div class="emoji">📱</div>
+<h3>Accompagnement digital</h3>
+<p>Conseils et accompagnement pour vos projets numériques.</p>
+</div>
+<div class="card">
+<div class="emoji">🎨</div>
+<h3>Communication digitale</h3>
+<p>Découvrez les outils de communication et de visibilité en ligne.</p>
+</div>
+<div class="card">
+<div class="emoji">🚀</div>
+<h3>Innovation</h3>
+<p>Explorez les nouvelles technologies et leurs opportunités.</p>
+</div>
+</div>
+</section>
+
+<section id="actualites">
+<h2>Actualités</h2>
+<p class="intro">Retrouvez prochainement nos nouveautés, conseils et informations sur le numérique.</p>
+</section>
+
+<section id="contact" class="contact">
+<h2>Contactez AFRIKDIGITAL</h2>
+<p>Vous souhaitez en savoir plus sur nos formations et nos services ? Écrivez-nous sur WhatsApp.</p>
+<a class="btn" href="https://wa.me/226XXXXXXXX" target="_blank">Discuter sur WhatsApp</a>
+</section>
+
+<footer>
+<p>© 2026 AFRIKDIGITAL - Tous droits réservés.</p>
+<p>Le savoir qui transforme votre avenir.</p>
+</footer>
 
 </body>
 </html>
