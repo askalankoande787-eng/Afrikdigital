@@ -1,14 +1,6 @@
 <!DOCTYPE html>
-<html lang="fr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#064e3b">
-  <meta name="description" content="DigitalFrik, le marché numérique africain. Découvrez et vendez des produits numériques.">
-  <link rel="manifest" href="./manifest.json">
-  <title>DigitalFrik - Le marché numérique africain</title>
-
-  <style>
+<html lang="fr"><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<head><style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: Arial, sans-serif;
@@ -247,15 +239,31 @@
       navigator.serviceWorker.register("./service-worker.js").catch(function() {});
     });
   }
-</script>
+   <section id="inscription-vendeur" style="padding:30px 20px;max-width:500px;margin:auto;">
+  <h2>Devenir vendeur sur DigitalFrik</h2>
+  <p>Crée gratuitement ton compte vendeur.</p>
 
-<script>
-const SUPABASE_URL = "COLLE_TON_PROJECT_URL_ICI";
-const SUPABASE_KEY = "COLLE_TA_PUBLISHABLE_KEY_ICI";
+  <form id="form-vendeur">
+    <label>Nom complet</label>
+    <input id="nom-vendeur" type="text" required
+      placeholder="Ton nom complet"
+      style="width:100%;padding:12px;margin:8px 0;">
 
-const supabaseClient = window.supabase.createClient(
-  SUPABASE_URL,
-  SUPABASE_KEY
-);
-</script> </body>
+    <label>Adresse e-mail</label>
+    <input id="email-vendeur" type="email" required
+      placeholder="Ton adresse e-mail"
+      style="width:100%;padding:12px;margin:8px 0;">
+
+    <label>Mot de passe</label>
+    <input id="password-vendeur" type="password" required
+      minlength="6" placeholder="6 caractères minimum"
+      style="width:100%;padding:12px;margin:8px 0;">
+
+    <button type="submit"
+      style="width:100%;padding:14px;background:#087f5b;color:white;border:0;border-radius:8px;">
+      Créer mon compte vendeur
+    </button>
+    <p id="message-vendeur"></p>
+  </form>
+</section> </body>
 </html>
