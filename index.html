@@ -264,5 +264,13 @@
     </button>
     <p id="message-vendeur"></p>
   </form>
-</section> </body>
+</section> <script>
+const SUPABASE_URL = "TON_PROJECT_URL";
+const SUPABASE_KEY = "TA_PUBLISHABLE_KEY";
+
+const supabaseClient = window.supabase.createClient(
+  SUPABASE_URL,
+  SUPABASE_KEY
+);
+</script></body>
 </html>
