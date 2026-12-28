@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr">
-<head>
+<head><link rel="manifest" href="./manifest.json">
+<meta name="theme-color" content="#063C2B">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AfrikDigital - Le savoir qui transforme votre avenir</title>
@@ -105,6 +106,13 @@ footer a{color:#e9bd58}
 <footer>
 <p>© 2026 AfrikDigital. Tous droits réservés.</p>
 <p>Le savoir qui transforme votre avenir.</p>
-</footer>
+</footer><script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js")
+      .catch((error) => console.error("Service Worker:", error));
+  });
+}
+</script>
 </body>
 </html>
