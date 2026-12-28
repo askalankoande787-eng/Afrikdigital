@@ -1,118 +1,253 @@
 <!DOCTYPE html>
 <html lang="fr">
-<head><link rel="manifest" href="./manifest.json">
-<meta name="theme-color" content="#063C2B">
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AfrikDigital - Le savoir qui transforme votre avenir</title>
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;background:#f7f9f7;color:#18352a;line-height:1.6}
-header{background:#063c2b;color:white;padding:22px 16px;text-align:center}
-.logo{font-size:27px;font-weight:bold;color:#e9bd58}
-header p{font-size:13px}
-nav{background:#092e23;padding:13px;text-align:center}
-nav a{color:white;text-decoration:none;margin:0 9px;font-size:13px}
-.hero{background:linear-gradient(135deg,#06442f,#087b50);color:white;text-align:center;padding:55px 20px}
-.hero h1{font-size:31px;margin-bottom:14px}
-.hero p{max-width:550px;margin:auto}
-.btn{display:inline-block;background:#e9bd58;color:#18352a;padding:12px 22px;border-radius:7px;text-decoration:none;font-weight:bold;margin-top:20px}
-section{padding:38px 17px;max-width:1000px;margin:auto}
-h2{text-align:center;margin-bottom:10px;color:#07583c}
-.intro{text-align:center;margin-bottom:24px;color:#63736a}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:17px}
-.card{background:white;padding:20px;border-radius:12px;box-shadow:0 3px 14px #00000010;border:1px solid #e8eee9}
-.card h3{color:#07583c;margin-bottom:8px}
-.price{font-weight:bold;color:#a47719;margin-top:12px}
-.tag{font-size:12px;color:#777}
-.card a{display:block;text-align:center;background:#087b50;color:white;text-decoration:none;padding:11px;border-radius:6px;margin-top:14px}
-.banner{background:#eaf3ed;padding:25px;border-radius:12px;text-align:center}
-footer{background:#063c2b;color:white;text-align:center;padding:27px 15px;font-size:13px}
-footer a{color:#e9bd58}
-</style>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#064e3b">
+  <meta name="description" content="DigitalFrik, le marché numérique africain. Découvrez et vendez des produits numériques.">
+  <link rel="manifest" href="./manifest.json">
+  <title>DigitalFrik - Le marché numérique africain</title>
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7faf8;
+      color: #18352b;
+      line-height: 1.6;
+    }
+    header {
+      background: #064e3b;
+      color: white;
+      padding: 17px 6%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .logo { font-size: 25px; font-weight: bold; }
+    .logo span { color: #f5c542; }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 15px;
+      font-size: 14px;
+    }
+    .hero {
+      background: linear-gradient(135deg, #064e3b, #087b59);
+      color: white;
+      text-align: center;
+      padding: 65px 20px;
+    }
+    .hero h1 { font-size: 35px; margin-bottom: 15px; }
+    .hero p { max-width: 600px; margin: auto; color: #e0f2e9; }
+    .search {
+      margin: 25px auto 0;
+      max-width: 550px;
+      display: flex;
+      background: white;
+      padding: 6px;
+      border-radius: 9px;
+    }
+    .search input {
+      flex: 1;
+      min-width: 0;
+      border: 0;
+      padding: 12px;
+      outline: none;
+      font-size: 15px;
+    }
+    .search button, .btn {
+      background: #f5c542;
+      color: #18352b;
+      border: 0;
+      padding: 12px 18px;
+      border-radius: 7px;
+      font-weight: bold;
+      text-decoration: none;
+      display: inline-block;
+      cursor: pointer;
+    }
+    .actions { margin-top: 24px; display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+    .btn-outline { border: 1px solid white; color: white; padding: 11px 18px; border-radius: 7px; text-decoration: none; }
+    section { padding: 45px 6%; }
+    .section-title { text-align: center; margin-bottom: 25px; }
+    .section-title h2 { color: #064e3b; font-size: 26px; }
+    .countries {
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 12px;
+    }
+    .country {
+      background: white; border: 1px solid #e2e8e4;
+      padding: 13px 18px; border-radius: 9px;
+    }
+    .categories, .products, .benefits {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+      gap: 15px;
+    }
+    .category, .product, .benefit {
+      background: white; border: 1px solid #e5ebe7;
+      padding: 20px; border-radius: 12px;
+      text-align: center;
+    }
+    .category .emoji { font-size: 32px; }
+    .category h3 { font-size: 15px; margin-top: 8px; }
+    .product { text-align: left; }
+    .product .picture {
+      background: #e2f2e9; height: 115px;
+      display: grid; place-items: center;
+      border-radius: 9px; font-size: 42px;
+      margin-bottom: 12px;
+    }
+    .product h3 { font-size: 16px; }
+    .price { color: #087b59; font-weight: bold; margin: 7px 0; }
+    .product small { color: #718078; }
+    .benefit .emoji { font-size: 30px; }
+    .seller {
+      background: #e8f4ed;
+      text-align: center;
+      padding: 45px 20px;
+    }
+    .seller h2 { color: #064e3b; margin-bottom: 10px; }
+    footer {
+      background: #063b2e;
+      color: white;
+      padding: 30px 6%;
+      text-align: center;
+    }
+    footer p { margin: 6px; font-size: 13px; }
+    @media(max-width: 600px) {
+      header { justify-content: center; }
+      nav { text-align: center; }
+      nav a { margin: 0 7px; }
+      .hero h1 { font-size: 28px; }
+      section { padding: 35px 5%; }
+    }
+  </style>
 </head>
+
 <body>
+
 <header>
-<div class="logo">AFRIK DIGITAL</div>
-<p>Le savoir qui transforme votre avenir</p>
+  <div class="logo">Digital<span>Frik</span></div>
+  <nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#categories">Catégories</a>
+    <a href="#produits">Produits</a>
+    <a href="#vendeur">Vendre</a>
+  </nav>
 </header>
-<nav>
-<a href="#accueil">Accueil</a>
-<a href="#boutique">Boutique</a>
-<a href="#formations">Formations</a>
-<a href="#apropos">À propos</a>
-<a href="#contact">Contact</a>
-</nav>
-<div class="hero" id="accueil">
-<h1>Bienvenue chez AfrikDigital</h1>
-<p>Découvrez des ebooks, des formations et des ressources pratiques pour apprendre, entreprendre et réussir dans le monde numérique.</p>
-<a href="#boutique" class="btn">Découvrir la boutique</a>
-</div>
-<section id="boutique">
-<h2>Notre boutique numérique</h2>
-<p class="intro">Des ressources pour développer vos connaissances et vos compétences.</p>
-<div class="grid">
-<div class="card">
-<h3>📘 Ebooks éducatifs</h3>
-<p>Des guides pratiques pour apprendre et progresser.</p>
-<p class="price">Prix bientôt disponible</p>
-<a href="#contact">Commander</a>
-</div>
-<div class="card">
-<h3>💼 Entrepreneuriat</h3>
-<p>Des conseils pour créer et développer votre activité.</p>
-<p class="price">Prix bientôt disponible</p>
-<a href="#contact">Commander</a>
-</div>
-<div class="card">
-<h3>💻 Marketing digital</h3>
-<p>Apprenez à développer votre présence sur Internet.</p>
-<p class="price">Prix bientôt disponible</p>
-<a href="#contact">Commander</a>
-</div>
-<div class="card">
-<h3>🎓 Formations pratiques</h3>
-<p>Développez de nouvelles compétences numériques.</p>
-<p class="price">Prix bientôt disponible</p>
-<a href="#contact">Commander</a>
-</div>
-</div>
-</section>
-<section id="formations">
-<h2>Nos formations</h2>
-<p class="intro">Apprenez à votre rythme avec des contenus accessibles et pratiques.</p>
-<div class="grid">
-<div class="card"><h3>🚀 Débuter sur Internet</h3><p>Découvrez les bases du numérique.</p></div>
-<div class="card"><h3>📱 Création de contenu</h3><p>Apprenez à créer des contenus attractifs.</p></div>
-<div class="card"><h3>🌍 Business numérique</h3><p>Explorez les opportunités du digital.</p></div>
-</div>
-</section>
-<section id="apropos">
-<div class="banner">
-<h2>À propos d'AfrikDigital</h2>
-<p>Notre mission est de rendre le savoir et les compétences numériques accessibles à tous, afin de contribuer à un avenir meilleur.</p>
-</div>
-</section>
-<section id="contact">
-<h2>Contactez-nous</h2>
-<p class="intro">Vous souhaitez acheter un produit ou obtenir des informations ? Contactez notre équipe.</p>
-<div class="banner">
-<p><strong>AFRIK DIGITAL</strong></p>
-<p>Le savoir qui transforme votre avenir.</p>
-<p>WhatsApp : numéro à ajouter</p>
-<p>Email : adresse à ajouter</p>
-</div>
-</section>
+
+<main>
+  <div class="hero" id="accueil">
+    <h1>Le marché numérique africain</h1>
+    <p>
+      Découvrez, achetez et vendez des produits numériques
+      partout en Afrique. Le savoir et les opportunités à portée de main.
+    </p>
+
+    <div class="search">
+      <input type="search" placeholder="Rechercher un ebook, une formation...">
+      <button type="button">Rechercher</button>
+    </div>
+
+    <div class="actions">
+      <a href="#produits" class="btn">Explorer les produits</a>
+      <a href="#vendeur" class="btn-outline">Devenir vendeur</a>
+    </div>
+  </div>
+
+  <section>
+    <div class="section-title">
+      <h2>DigitalFrik en Afrique</h2>
+      <p>Une plateforme pour plusieurs pays.</p>
+    </div>
+    <div class="countries">
+      <div class="country">🇧🇫 Burkina Faso</div>
+      <div class="country">🇨🇮 Côte d'Ivoire</div>
+      <div class="country">🇸🇳 Sénégal</div>
+      <div class="country">🇲🇱 Mali</div>
+      <div class="country">🇧🇯 Bénin</div>
+      <div class="country">🇹🇬 Togo</div>
+    </div>
+  </section>
+
+  <section id="categories">
+    <div class="section-title">
+      <h2>Nos catégories</h2>
+      <p>Trouvez les ressources numériques qui vous intéressent.</p>
+    </div>
+    <div class="categories">
+      <div class="category"><div class="emoji">📚</div><h3>Ebooks et livres numériques</h3></div>
+      <div class="category"><div class="emoji">🎓</div><h3>Formations et vidéos</h3></div>
+      <div class="category"><div class="emoji">🎨</div><h3>Créations graphiques</h3></div>
+      <div class="category"><div class="emoji">💻</div><h3>Logiciels et outils</h3></div>
+      <div class="category"><div class="emoji">🎵</div><h3>Musiques et audios</h3></div>
+      <div class="category"><div class="emoji">✨</div><h3>Autres produits numériques</h3></div>
+    </div>
+  </section>
+
+  <section id="produits">
+    <div class="section-title">
+      <h2>Produits à découvrir</h2>
+      <p>Quelques exemples de produits disponibles sur la plateforme.</p>
+    </div>
+    <div class="products">
+      <div class="product">
+        <div class="picture">📘</div>
+        <h3>Guide du marketing digital</h3>
+        <p class="price">2 500 FCFA</p>
+        <small>Exemple de produit</small>
+      </div>
+      <div class="product">
+        <div class="picture">🎓</div>
+        <h3>Formation en ligne</h3>
+        <p class="price">Prix à définir</p>
+        <small>Exemple de produit</small>
+      </div>
+      <div class="product">
+        <div class="picture">🎨</div>
+        <h3>Pack de créations graphiques</h3>
+        <p class="price">Prix à définir</p>
+        <small>Exemple de produit</small>
+      </div>
+    </div>
+  </section>
+
+  <section class="seller" id="vendeur">
+    <h2>Vous avez un produit numérique ?</h2>
+    <p>Rejoignez DigitalFrik et préparez votre boutique en ligne.</p>
+    <p style="margin:18px 0;">Inscription vendeur gratuite.</p>
+    <a href="#accueil" class="btn">Espace vendeur bientôt disponible</a>
+  </section>
+
+  <section>
+    <div class="section-title">
+      <h2>Pourquoi DigitalFrik ?</h2>
+    </div>
+    <div class="benefits">
+      <div class="benefit"><div class="emoji">🌍</div><h3>Marché africain</h3><p>Une ambition panafricaine.</p></div>
+      <div class="benefit"><div class="emoji">🔒</div><h3>Confiance</h3><p>Une expérience pensée pour les utilisateurs.</p></div>
+      <div class="benefit"><div class="emoji">🚀</div><h3>Opportunités</h3><p>Valorisez vos créations numériques.</p></div>
+    </div>
+  </section>
+</main>
+
 <footer>
-<p>© 2026 AfrikDigital. Tous droits réservés.</p>
-<p>Le savoir qui transforme votre avenir.</p>
-</footer><script>
-if ("serviceWorker" in navigator) {
-  window.addEventListener("load", () => {
-    navigator.serviceWorker.register("./service-worker.js")
-      .catch((error) => console.error("Service Worker:", error));
-  });
-}
+  <div class="logo">Digital<span>Frik</span></div>
+  <p>Le marché numérique africain</p>
+  <p>Une plateforme de la marque AfrikDigital.</p>
+  <p>© 2026 DigitalFrik - Tous droits réservés.</p>
+</footer>
+
+<script>
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function() {
+      navigator.serviceWorker.register("./service-worker.js").catch(function() {});
+    });
+  }
 </script>
+
 </body>
 </html>
