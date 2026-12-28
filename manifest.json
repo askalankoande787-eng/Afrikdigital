@@ -1,0 +1,24 @@
+
+{
+  "name": "AfrikDigital",
+  "short_name": "AfrikDigital",
+  "description": "Le savoir qui transforme votre avenir",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#063C2B",
+  "theme_color": "#063C2B",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
