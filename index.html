@@ -264,15 +264,19 @@
     </button>
     <p id="message-vendeur"></p>
   </form>
-</section> <script>
-https://wclvrndhqheargtrnupg.supabase.co
-sb_publishable_YCuKKcCK45hTFY4dr_XlAg_XRHlXBk-
+  </section>
+
+<script>
+const SUPABASE_URL = "https://wclvrndhqheargtrnupg.supabase.co";
+const SUPABASE_KEY = sb_publishable_YCuKKcCK45hTFY4dr_XlAg_XRHlXBk-
 
 const supabaseClient = window.supabase.createClient(
   SUPABASE_URL,
   SUPABASE_KEY
 );
-</script><script>
+</script>
+
+<script>
 document.getElementById("form-vendeur").addEventListener("submit", async function(e) {
   e.preventDefault();
 
@@ -281,7 +285,7 @@ document.getElementById("form-vendeur").addEventListener("submit", async functio
   const password = document.getElementById("password-vendeur").value;
   const message = document.getElementById("message-vendeur");
 
-  message.textContent = ""Connexion à Supabase...";
+  message.textContent = "Connexion à Supabase...";
 
   const { data, error } = await supabaseClient.auth.signUp({
     email: email,
@@ -291,11 +295,13 @@ document.getElementById("form-vendeur").addEventListener("submit", async functio
     }
   });
 
- if (error) {
-  message.textContent = "Erreur : " + error.message;
-} else {
-  message.textContent = "Compte créé ! Vérifie ton e-mail.";
- }
+  if (error) {
+    message.textContent = "Erreur : " + error.message;
+  } else {
+    message.textContent = "Compte créé ! Vérifie ton e-mail.";
+  }
 });
-</script></body>
+</script>
+
+</body>
 </html>
