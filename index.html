@@ -281,7 +281,7 @@ document.getElementById("form-vendeur").addEventListener("submit", async functio
   const password = document.getElementById("password-vendeur").value;
   const message = document.getElementById("message-vendeur");
 
-  message.textContent = "Création du compte en cours...";
+  message.textContent = ""Connexion à Supabase...";
 
   const { data, error } = await supabaseClient.auth.signUp({
     email: email,
@@ -291,11 +291,11 @@ document.getElementById("form-vendeur").addEventListener("submit", async functio
     }
   });
 
-  if (error) {
-    message.textContent = "Erreur : " + error.message;
-  } else {
-    message.textContent = "Compte créé ! Vérifie ton e-mail pour confirmer ton inscription.";
-  }
+ if (error) {
+  message.textContent = "Erreur : " + error.message;
+} else {
+  message.textContent = "Compte créé ! Vérifie ton e-mail.";
+ }
 });
 </script></body>
 </html>
